@@ -1,0 +1,14 @@
+package hello;
+public class q1 {
+	public static void main(String[] args) {
+	double num=2.222;
+	float num1=12.22222f;
+	int num2=123456;
+	short num3=238;
+	long num4=1298989;
+	byte num5=12;
+	char num6='g';
+	boolean pass=true;
+	System.out.println(num1);
+	}
+}
